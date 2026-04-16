@@ -1,0 +1,229 @@
+/*
+     default font-size for
+     *normal text or paragraph ----> 16px = 1em = 100% 
+     *h1 ----> 32px = 2em = 200%
+                       ----------------------------------
+    *default font-weight for h1 = bold
+    *font shorthand------> font: style variant weight size/line-height(egbari) family(egbari);
+    *background shorthand-----> background: color image repeat position/size origin;
+                       ----------------------------------
+    *Attribute Selectors:
+    1- [attr]
+    2- element[attr]
+    3- [attr="value"]
+    4- element [attr="value"]
+    5- [attr ^="value"] start with
+    6- [attr $="value"] end with
+    7- [attr *="value"] containing a specified value
+    8- [attr ~="value"] containing a specified word
+    9- [attr="value" i] case sensitive
+                       ----------------------------------
+    *Transform:
+    1- translate == move(x,y)
+    2- scale == zoom in or zoom out(x,y) default value = 1  
+    3- rotate
+    4- skew == الانحراف                
+    5- matrix(scaleX, skewY, skewX, scaleY, translateX, translateY)
+                       ----------------------------------
+    *hide   ----> (visibility: hidden;)                 
+    *delete ----> (display: none;)
+    *transparency ----> ( opacity: 0;)
+                       ----------------------------------
+    *if flex-direction == row
+    then justify-content ----> X axis
+    align-items   ----> Y axis
+    align-content ----> Y axis, need to wrap
+
+    *if flex-direction == column
+    then justify-content ----> Y axis                 
+    align-items   ----> X axis
+    align-content ----> X axis, need to wrap
+
+
+*/
+
+body{
+    background: white;
+    font-family: sans-serif;
+    color: black;
+    padding: 20px;
+    
+}
+header{
+    text-align: center;
+    color: white;
+    background: black;
+    padding: 15px;
+    border-radius: 15px 15px 15px 15px;
+}
+footer{
+    text-align: center;
+    margin-top: 150px;
+    padding: 20px;
+    background: steelblue;
+    color: white;
+}
+nav{
+    background: steelblue;
+    color: white;
+    padding: 10px;
+    border-radius: 15px 15px 15px 15px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+   
+    flex-wrap: wrap;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    background: black;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: .5s ease;
+}
+nav a:hover{
+   background: rgba(215, 182, 182, 0.452);
+   color: rgb(255, 255, 255);
+}
+main{
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+section p{
+    margin: 30px;
+    font-size: 20px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse; 
+    margin-top: 15px;
+}
+th,td{
+    border: 3px solid;
+    text-align: center;
+    padding: 12px;
+
+}
+th{
+    background: steelblue;
+    color: white;
+    border-radius: 10px;
+}
+tr{
+    background:white;
+}
+
+form p{
+    font-weight: bold;
+}
+input{
+    padding: 5px;
+    border-radius: 5px;
+    width: 100%;
+}
+button{
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100%;
+    transition: .5s;
+}
+button:hover{
+    background: steelblue;
+    color: white;
+}
+.notes{
+    border-radius: 10px;
+    padding: 30px;
+}
+main li{
+    font-weight: bold;
+}
+@media(min-width:768px) and (max-width:1200px){
+    main{
+        margin: 1.5rem;
+        padding: 1.5rem;
+    }
+    table{
+        font-size: 15px;
+    }
+    th,td{
+        padding: 10px;
+    }
+    nav ul{
+        gap: 1rem;
+    }
+}
+
+@media(max-width:768px){
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    nav a{
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+    }
+    header h1{
+        font-size: 1.5rem;
+    }
+    header p{
+        font-size: 1rem;
+    }
+    main{
+        margin: 1rem;
+        padding: 1rem;
+    }
+    section h2{
+        font-size: 1.3rem;
+    }
+    table{
+        display: block;
+        font-size: .8rem;
+    }
+    th ,td{
+        padding: 6px;
+    }
+    form{
+        width: 100%;
+        max-width: 100%;
+    }
+    input button{
+        font-size: .9rem;
+        padding: 8px;
+    }
+    footer{
+        font-size: .8rem;
+        padding: .8rem;
+    }
+}
+@media(max-width:500px){
+    body{
+        font-size: 14px;
+    }
+    header h1{
+        font-size: 1.2rem;
+    }
+    main{
+        margin: .5rem;
+        padding: .8rem;
+    }
+    th,td{
+        padding: 4px;
+        font-size: .7rem;
+    }
+    button{
+        padding: 8px;
+    }
+}
